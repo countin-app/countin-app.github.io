@@ -1,13 +1,14 @@
 # Count-In: terms of use
 
-**Last updated:** 20 December 2026
+**Last updated:** 21 December 2026
 
 These terms are between you and **Ljubomir Brščić** ("I"), the developer of Count-In. By installing or using Count-In you agree to them. Contact: **countinmail@gmail.com**
 
 ## 1. The purchase and your licence
 
-- Count-In is a **one-time purchase** through Google Play. There's no subscription.
-- The purchase gives you a personal, non-transferable licence to use Count-In on the devices signed in to your Google account, under Google Play's own terms.
+- Count-In is **free to try**: the free version holds up to 15 songs and everything else works.
+- The **full version** is a **one-time in-app purchase** through Google Play. There's no subscription.
+- The purchase gives you a personal, non-transferable licence to use the full version on the devices signed in to your Google account, under Google Play's own terms.
 - Updates are included for as long as I publish them. I don't promise any particular feature or update.
 
 ## 2. Refunds

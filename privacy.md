@@ -1,6 +1,6 @@
 # Count-In: privacy policy
 
-**Last updated:** 20 December 2026
+**Last updated:** 21 December 2026
 
 Count-In is a songbook app for bands. One phone leads, the others follow, and the phones talk to each other directly. This policy explains what happens to information when you use it. The short version: **Count-In has no account, no server, no ads and no analytics, and I don't receive any of your data.**
 
@@ -17,7 +17,7 @@ Everything you put into Count-In stays in the app's private storage on your phon
 - your settings, including the name you choose to show the band;
 - automatic backups (one per day, the last 7) and copies made before syncing with another phone.
 
-Count-In has no internet permission, so the app itself can't send any of this anywhere. It leaves the app only when **you** do one of these:
+Count-In doesn't send any of this anywhere: it works with no internet, and its own code never uses it. (Android does list an internet permission, because Google's purchase library includes it to talk to Google Play.) Your content leaves the app only when **you** do one of these:
 - **Export to file:** you choose where the file is saved (for example, your Downloads folder or a cloud drive). What happens to it after that is up to you and the place you saved it.
 - **Play together with other phones:** see the next section.
 
@@ -40,13 +40,14 @@ Phones nearby that run Count-In can see that a Count-In phone is looking for its
 | Nearby devices / Bluetooth (scan, advertise, connect) | To find and connect to your bandmates' phones. |
 | Nearby Wi-Fi devices, Wi-Fi state | To use Wi-Fi for a faster connection between the phones. |
 | Vibration | A short buzz on a long press and on the count-in. |
+| Google Play billing, internet | Added by Google's purchase library, so the app can ask Google Play whether you've unlocked it. |
 
 You can refuse these permissions. Count-In then works on its own, without connecting to other phones.
 
 ## Google services
 
 - **Google Play services (Nearby Connections).** The connection between phones is made by a Google library. According to Google, it collects connection performance data (such as how long it took to find and connect to another phone) together with the device model, country, Android version and app name, to improve the service. Google handles that data under its own privacy policy: https://policies.google.com/privacy
-- **Google Play (purchase).** Count-In is bought through Google Play, which handles the payment. I never see your card or payment details. Google gives me limited order information, such as an order number, the country and the amount paid. I use it only for accounting, tax records and handling refunds, and keep it as long as tax law requires.
+- **Google Play (purchase).** Count-In is free to try; the full version is unlocked with a one-time purchase through Google Play, which handles the payment. To know whether you've unlocked it, the app asks Google Play on your phone, and remembers the answer on the phone. I never see your card or payment details. Google gives me limited order information, such as an order number, the country and the amount paid. I use it only for accounting, tax records and handling refunds, and keep it as long as tax law requires.
 
 ## Children
 
