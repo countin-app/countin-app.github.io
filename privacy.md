@@ -54,6 +54,8 @@ You can refuse these permissions. Count-In then works on its own, without connec
 
 If you email me, including with **Send feedback** in the app, I receive your address and what you write, plus the app version and phone model if you leave them in. I use it only to reply and fix problems. The app only opens a draft in your mail app: you see everything in it, and nothing is sent until you send it.
 
+I use an AI assistant (Claude, made by Anthropic) to help me read and sort feedback, so it sees your message, your address and the details above. It doesn't reply to you or decide anything: I do. Anthropic handles that data under its own privacy policy: https://www.anthropic.com/legal/privacy
+
 ## Children
 
 Count-In is not aimed at children under 13 (under 16 in some EU countries). It doesn't collect personal data from anyone, children included.
