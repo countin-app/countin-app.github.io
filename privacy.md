@@ -6,7 +6,7 @@ Count-In is a songbook app for bands. One phone leads, the others follow, and th
 
 ## Who is responsible
 
-Count-In is made by **Ljubomir Brščić**, an individual developer based in Serbia.
+Count-In is made by **Ljubomir Brščić**, an individual developer based in Serbia, publishing on Google Play under the name **Flat Five Projects**.
 Contact: **countinmail@gmail.com**
 
 ## What stays on your phone
