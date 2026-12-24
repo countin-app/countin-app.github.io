@@ -17,9 +17,10 @@ Everything you put into Count-In stays in the app's private storage on your phon
 - your settings, including the name you choose to show the band;
 - automatic backups (one per day, the last 7) and copies made before syncing with another phone.
 
-Count-In doesn't send any of this anywhere: it works with no internet, and its own code never uses it. (Android does list an internet permission, because Google's purchase library includes it to talk to Google Play.) Your content leaves the app only when **you** do one of these:
+Count-In doesn't send any of this anywhere: it works with no internet, and its own code never uses it. (Android does list an internet permission, because Google's purchase library includes it to talk to Google Play.) Your content leaves the app only in these ways:
 - **Export to file:** you choose where the file is saved (for example, your Downloads folder or a cloud drive). What happens to it after that is up to you and the place you saved it.
 - **Play together with other phones:** see the next section.
+- **Android's backup, if it's turned on in your phone's settings:** Android keeps a copy of Count-In's data (your songs and settings, including the band code) in **your own Google account**, so it's there when you set up a new phone. Count-In allows this only when your phone can encrypt the backup, which needs Android 9 or newer and a screen lock. I can't see these backups. You can turn them off in Android's settings. Setting up a new phone directly from the old one can copy the same data.
 
 ## What is shared with other phones, and when
 
@@ -59,7 +60,7 @@ Count-In is not aimed at children under 13 (under 16 in some EU countries). It d
 
 ## Your rights
 
-Under data protection law (in the EU and the UK the GDPR, in Serbia the Law on Personal Data Protection) you have the right to ask what data I hold about you, and to have it corrected or deleted. Apart from the order information Google gives me when you buy the app, and any emails you've sent me, I don't hold any. To delete everything Count-In keeps on your phone, uninstall the app or clear its storage in Android settings.
+Under data protection law (in the EU and the UK the GDPR, in Serbia the Law on Personal Data Protection) you have the right to ask what data I hold about you, and to have it corrected or deleted. Apart from the order information Google gives me when you buy the app, and any emails you've sent me, I don't hold any. To delete everything Count-In keeps on your phone, uninstall the app or clear its storage in Android settings. A backup in your Google account can be deleted in your Google account's backup settings.
 
 For any question or request, write to **countinmail@gmail.com**. You can also complain to your data protection authority. In Serbia that is the Commissioner for Information of Public Importance and Personal Data Protection (Poverenik).
 
