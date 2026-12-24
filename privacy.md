@@ -1,8 +1,8 @@
 # Count-In: privacy policy
 
-**Last updated:** 21 December 2026
+**Last updated:** 24 December 2026
 
-Count-In is a songbook app for bands. One phone leads, the others follow, and the phones talk to each other directly. This policy explains what happens to information when you use it. The short version: **Count-In has no account, no server, no ads and no analytics, and I don't receive any of your data.**
+Count-In is a songbook app for bands. One phone leads, the others follow, and the phones talk to each other directly. This policy explains what happens to information when you use it. The short version: **Count-In has no account, no server, no ads and no analytics, and I don't receive any of your data unless you write to me.**
 
 ## Who is responsible
 
@@ -49,13 +49,17 @@ You can refuse these permissions. Count-In then works on its own, without connec
 - **Google Play services (Nearby Connections).** The connection between phones is made by a Google library. According to Google, it collects connection performance data (such as how long it took to find and connect to another phone) together with the device model, country, Android version and app name, to improve the service. Google handles that data under its own privacy policy: https://policies.google.com/privacy
 - **Google Play (purchase).** Count-In is free to try; the full version is unlocked with a one-time purchase through Google Play, which handles the payment. To know whether you've unlocked it, the app asks Google Play on your phone, and remembers the answer on the phone. I never see your card or payment details. Google gives me limited order information, such as an order number, the country and the amount paid. I use it only for accounting, tax records and handling refunds, and keep it as long as tax law requires.
 
+## If you write to me
+
+If you email me, including with **Send feedback** in the app, I receive your address and what you write, plus the app version and phone model if you leave them in. I use it only to reply and fix problems. The app only opens a draft in your mail app: you see everything in it, and nothing is sent until you send it.
+
 ## Children
 
 Count-In is not aimed at children under 13 (under 16 in some EU countries). It doesn't collect personal data from anyone, children included.
 
 ## Your rights
 
-Under data protection law (in the EU and the UK the GDPR, in Serbia the Law on Personal Data Protection) you have the right to ask what data I hold about you, and to have it corrected or deleted. Apart from the order information Google gives me when you buy the app, I don't hold any. To delete everything Count-In keeps on your phone, uninstall the app or clear its storage in Android settings.
+Under data protection law (in the EU and the UK the GDPR, in Serbia the Law on Personal Data Protection) you have the right to ask what data I hold about you, and to have it corrected or deleted. Apart from the order information Google gives me when you buy the app, and any emails you've sent me, I don't hold any. To delete everything Count-In keeps on your phone, uninstall the app or clear its storage in Android settings.
 
 For any question or request, write to **countinmail@gmail.com**. You can also complain to your data protection authority. In Serbia that is the Commissioner for Information of Public Importance and Personal Data Protection (Poverenik).
 
