@@ -2,7 +2,7 @@
 
 **Last updated:** 21 December 2026
 
-These terms are between you and **Ljubomir Brščić** ("I"), the developer of Count-In. By installing or using Count-In you agree to them. Contact: **countinmail@gmail.com**
+These terms are between you and **Ljubomir Brščić** ("I"), the developer of Count-In, publishing on Google Play under the name **Flat Five Projects**. By installing or using Count-In you agree to them. Contact: **countinmail@gmail.com**
 
 ## 1. The purchase and your licence
 
